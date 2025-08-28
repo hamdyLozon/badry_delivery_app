@@ -1,0 +1,172 @@
+name: badry_flutter_app
+description: "Driving school project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+5
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  # State management.
+  flutter_bloc: ^9.0.0
+  # Code generation.
+  freezed: ^2.5.7
+  freezed_annotation: ^2.4.4
+  # For dependency injection.
+  get_it: ^8.0.3
+  # Classes and helper functions that support JSON code generation.
+  json_annotation: ^4.9.0
+  json_serializable: ^6.9.0
+  # Networking.
+  dio: ^5.8.0+1
+  retrofit: ^4.4.2
+  retrofit_generator: ^9.1.7
+  pretty_dio_logger: ^1.4.0
+  # Localization.
+  easy_localization: ^3.0.7+1
+  # For reading and writing simple key-value pairs.
+  shared_preferences: ^2.5.1
+  # An SVG rendering and widget library
+  flutter_svg: ^2.0.16
+  # For adapting screen and font size.
+  flutter_screenutil: ^5.9.3
+  # provides API to store data in secure storage.
+  flutter_secure_storage: ^9.2.4
+  # For generic location
+  geolocator: ^13.0.4
+  # For integrating Google Maps in iOS and Android applications.
+  google_maps_flutter: ^2.12.1
+  # To get polyline points
+  flutter_polyline_points: ^2.1.0
+  # Fully customizable OTP Entry TextField
+  flutter_otp_text_field: ^1.5.1+1
+  # Provides a cross-platform (iOS, Android) API to request and check permissions.
+  permission_handler: ^12.0.0+1
+  # For firebase.
+  firebase_messaging: ^15.2.4
+  firebase_database: ^11.3.5
+  firebase_core: ^3.13.0
+  # Provides easy geocoding and reverse-geocoding features.
+  geocoding: ^3.0.0
+  # Add shimmer effect in Flutter project
+  shimmer: ^3.0.0
+  # Selecting images from the Android and iOS image library, and taking new pictures with the camera.
+  image_picker: ^1.1.2
+  # For launching a URL
+  url_launcher: ^6.2.5
+  # For displaying and scheduling local notifications
+  flutter_local_notifications: ^19.1.0
+  # Callkit Incoming to show callkit screen
+  #flutter_callkit_incoming: ^2.5.2
+  # Create toast messages
+  fluttertoast: ^8.2.12
+  # For discovering the state of the network (WiFi & mobile/cellular) connectivity on Android and iOS.
+  connectivity_plus: ^6.1.4
+  # for easy access to device's location in real-time.
+  location: ^8.0.0
+  # Easily configure any flutter application with global variables
+  flutter_dotenv: ^5.2.1
+  # Render After Effects animations natively on Flutter.
+  lottie: ^3.3.1
+  # For Load and cache network images
+  cached_network_image: ^3.4.1
+  # For splash screen.
+  flutter_native_splash: ^2.4.6
+  # For seamless internet connectivity checks
+  internet_connection_checker_plus: ^2.7.2
+  # To provide SMS code autofill support
+  sms_autofill: ^2.4.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.14
+  # Updating your Flutter app's launcher icon
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/badry_icon.png"
+  min_sdk_android: 21
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/langs/
+    - assets/sounds/
+    - .env
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: tajawal
+      fonts:
+       - asset: fonts/tajawal_black.ttf
+       - asset: fonts/tajawal_medium.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

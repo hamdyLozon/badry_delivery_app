@@ -1,0 +1,8 @@
+flutter_native_splash:
+# splash for ios and android under 12
+  color: "#2E2E2E"
+  image: assets/images/badry_splash_icon.png
+  
+  android_12:
+    color: "#2E2E2E"
+    image: assets/images/badry_splash_icon.png

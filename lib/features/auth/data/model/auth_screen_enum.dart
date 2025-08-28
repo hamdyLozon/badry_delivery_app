@@ -1,0 +1,1 @@
+enum AuthScreenEnum { signIn, signUp,}
